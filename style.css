@@ -491,3 +491,138 @@ footer a {
   opacity: 0.4;
   cursor: default;
 }
+/* ---------- phone: scroll down instead of flipping ---------- */
+@media (max-width: 700px) {
+  body {
+    height: auto;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  main {
+    min-height: calc(100vh - 50px);
+    overflow: visible;
+  }
+
+  h1 {
+    top: 12px;
+    left: 12px;
+    font-size: 1.7rem;
+    padding: 4px 12px;
+  }
+
+  .cover,
+  .back-cover {
+    height: 58vh;
+    max-width: 82vw;
+  }
+
+  .open main {
+    display: block;
+    padding: 80px 14px 90px;
+  }
+
+  .stage {
+    width: 100%;
+    aspect-ratio: auto;
+    font-size: 16px;
+  }
+
+  .frame {
+    display: none;
+  }
+
+  .spread,
+  .spread.active {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 18px;
+    scroll-margin-top: 12px;
+  }
+
+  .leaf,
+  .leaf.left,
+  .leaf.right {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: auto;
+    height: auto;
+    padding: 24px 20px 6em;
+    background: #f6ecd8;
+    border-radius: 4px;
+    box-shadow: 0 6px 14px rgba(59, 47, 38, 0.35);
+  }
+
+  .leaf.left { order: 1; }
+  .leaf.right { order: 2; }
+
+  .about {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 28px;
+  }
+
+  .polaroid {
+    flex: none;
+    width: 12em;
+  }
+
+  .about-text {
+    padding-top: 0.5em;
+  }
+
+  .welcome {
+    position: static;
+    margin-top: 1em;
+  }
+
+  .contents-title {
+    margin-top: 0.3em;
+  }
+
+  .toc {
+    margin-top: 1.5em;
+  }
+
+  .label {
+    margin-top: 0.3em;
+  }
+
+  .desc {
+    font-size: 1.5em;
+  }
+
+  .project-card {
+    width: 72%;
+    margin: 1em auto 0;
+  }
+
+  .click-note {
+    margin: 1.2em 0 0;
+    font-size: 1.7em;
+  }
+
+  .bride-photo {
+    position: static;
+    display: block;
+    width: 7em;
+    margin: 1.2em auto 0;
+  }
+
+  .s-skull { bottom: 1em; left: 8%; }
+  .s-skate { bottom: 1.5em; right: 14%; }
+  .s-death { bottom: 1.5em; left: 10%; }
+
+  .open .controls {
+    position: fixed;
+    bottom: 10px;
+    z-index: 5;
+  }
+
+  #prev,
+  #next {
+    display: none;
+  }
+}
