@@ -466,6 +466,23 @@ footer a {
   box-shadow: 0 0.3em 0.8em rgba(59, 47, 38, 0.35);
   transform: rotate(6deg);
 }
+* ---------- No Way Out stickers ---------- */
+.tarot-photo {
+  position: absolute;
+  top: 1em;
+  right: 0.5em;
+  width: 5em;
+  padding: 0.3em 0.3em 1em;
+  background: #fffaf0;
+  box-shadow: 0 0.3em 0.8em rgba(59, 47, 38, 0.35);
+  transform: rotate(5deg);
+}
+
+.s-oldphone { top: 0.5em; right: 7.5em; width: 4em; transform: rotate(-6deg); }
+
+.s-card1 { top: 5%; right: 1em; width: 4.5em; transform: rotate(8deg); }
+.s-card2 { top: 40%; right: 1.5em; width: 4.5em; transform: rotate(-6deg); }
+.s-card3 { bottom: 0; right: 1em; width: 2.8em; transform: rotate(8deg); }
 /* ---------- buttons under the book ---------- */
 .controls {
   position: absolute;
